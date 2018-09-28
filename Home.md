@@ -4,6 +4,6 @@ USN: 2GI17IS042 GIT, Belgaum
 
 Respected sir,
 
-All the options under the command "jornalctl" which were assigned to me are performed and posted in this repository's wiki pages along with snaps. Please browse the "Pages" sidebar.
+All the options under the command "journalctl" which were assigned to me are performed and posted in this repository's wiki pages along with snaps. Please browse the "Pages" sidebar.
 
 Thank you.
